@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.4, minimum-scale=0.1, maximum-scale=0.4">
+    <title>Portfolio Jafisik</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- <link rel="icon" href="../pictures/logo.png" type="image/png"> -->
+</head>
+<body>
+    <img src="images/name/n7.png" class="logo">
+    <script>
+const images = Array.from({ length: 10 }, (_, i) => `images/name/n${i}.png`);
+
+document.querySelectorAll('.logo').forEach(img => {
+  img.addEventListener('mouseenter', () => {
+    const randomSrc = images[Math.floor(Math.random() * images.length)];
+    img.src = randomSrc;
+  });
+});
+
+    </script>
+    
+</body>
+</html>
