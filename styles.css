@@ -7,4 +7,48 @@ body{
     width: 40%;
     margin-left: 30%;
     margin-right: 30%;
+    margin-top: 8%;
+}
+
+.navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        color: #3b4649;
+        position: fixed;
+        width: 100%;
+        background-color: black;
+        top:0;
+        left:0;
+    }
+
+.navbar a {
+    padding: 5px 10px;
+    color: #3b4649;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.navbar a:hover{
+    padding: 5px 10px;
+    background-color: crimson;
+    transform: scale(1.05);
+}
+
+.frame {
+  background-image: url("images/borders/b1.PNG");
+  background-repeat: no-repeat;
+  background-size: contain; /* zobrazí celý obrázek */
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.content {
+  width: 30%;
+  text-align: center;
+  color: white;
+  padding-bottom: 2%;
 }

@@ -8,18 +8,33 @@
     <!-- <link rel="icon" href="../pictures/logo.png" type="image/png"> -->
 </head>
 <body>
+    <div class="navbar">
+        <a href="../cz/index.html">O mně</a>
+        <a href="../cz/cv.html">Životopis</a>
+        <a href="../cz/projects.html">Projekty</a>
+        <a href="../cz/projects.html">English</a>
+    </div>
     <img src="images/name/n7.png" class="logo">
     <script>
-const images = Array.from({ length: 10 }, (_, i) => `images/name/n${i}.png`);
+      const images = Array.from({ length: 10 }, (_, i) => `images/name/n${i}.png`);
 
-document.querySelectorAll('.logo').forEach(img => {
-  img.addEventListener('mouseenter', () => {
-    const randomSrc = images[Math.floor(Math.random() * images.length)];
-    img.src = randomSrc;
-  });
-});
+      document.querySelectorAll('.logo').forEach(img => {
+        img.addEventListener('mouseenter', () => {
+          const randomSrc = images[Math.floor(Math.random() * images.length)];
+          img.src = randomSrc;
+        });
+    });
 
     </script>
+    <div class="frame">
+      <div class="content">
+        <h2>O mně</h2>
+          <p>Dobrý den, jsem programátor s 3 roční praxí v oboru.
+              Vystudoval jsem Mendelovou Střední Školu (informační technologie) a Ostravskou Univerzitu (aplikovaná informatika) jako bakalář.<br><br>
+              Celý můj život mi přišly počítače fascinující a dělám vše, abych pochopil jak fungují.
+          </p>
+      </div>
+    </div>
     
 </body>
 </html>
